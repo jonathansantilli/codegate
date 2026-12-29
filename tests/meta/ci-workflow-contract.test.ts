@@ -62,7 +62,7 @@ describe("task 04 ci workflow contract", () => {
   it("pins semantic PR title action to an immutable commit SHA", () => {
     const workflow = read(".github/workflows/semantic-pr-title.yml");
     expect(workflow).toContain(
-      "amannn/action-semantic-pull-request@48f256284bd46cdaab1048c3721360e808335d50",
+      "amannn/action-semantic-pull-request@2252a14e810aa9b85c2d560bd7070c802206ecf6",
     );
     expect(workflow).not.toContain("amannn/action-semantic-pull-request@v6");
   });
