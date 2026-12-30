@@ -24,7 +24,7 @@ describe("task 04 ci workflow contract", () => {
     expect(ci).toContain("ubuntu-latest");
     expect(ci).toContain("macos-latest");
     expect(ci).toContain("windows-latest");
-    expect(ci).toContain("20.19.0");
+    expect(ci).not.toContain("20.19.0");
     expect(ci).toContain("22.13.0");
     expect(ci).toContain("24.x");
     expect(ci).toContain("npm run lint");

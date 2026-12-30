@@ -39,8 +39,9 @@ describe("task 02 tooling contract", () => {
 
   it("declares a node engine compatible with latest toolchain", () => {
     const nodeEngine = readPackageJson().engines?.node ?? "";
-    expect(nodeEngine).toContain("20");
+    expect(nodeEngine).not.toContain("20");
     expect(nodeEngine).toContain("22");
+    expect(nodeEngine).toContain("24");
   });
 
   it("configures a pre-commit hook for staged linting and formatting", () => {

@@ -26,7 +26,6 @@ jobs:
           - macos-latest
           - windows-latest
         node-version:
-          - 20.19.0
           - 22.13.0
           - 24.x
     steps:
@@ -90,7 +89,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7.1.0
         with:
-          node-version: 20.19.0
+          node-version: 22.13.0
           cache: npm
 
       - name: Install dependencies
