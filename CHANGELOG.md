@@ -1,3 +1,11 @@
+# [2.0.0](https://github.com/jonathansantilli/codegate/compare/v1.4.2...v2.0.0) (2026-12-30)
+
+- feat!: require Node.js 22.13 or newer ([#179](https://github.com/jonathansantilli/codegate/issues/179)) ([a528539](https://github.com/jonathansantilli/codegate/commit/a5285397d1ecb1f781d3ddd005b999a865871acb))
+
+### BREAKING CHANGES
+
+- Node.js 20 is no longer supported. Use Node.js 22.13 or newer.
+
 ## [1.4.2](https://github.com/jonathansantilli/codegate/compare/v1.4.1...v1.4.2) (2026-09-02)
 
 ### Bug Fixes
